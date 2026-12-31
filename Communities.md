@@ -81,6 +81,7 @@ Sites that list startups for long-term visibility.
 - **[Capterra](https://www.capterra.com/)** – Review platform for software businesses.
 - **[GetApp](https://www.getapp.com/)** – Business software directory.
 - **[SaaSworthy](https://www.saasworthy.com/)** – SaaS comparison and reviews.
+- **[Hecton](https://hecton.pro)** – Monthly product index for founders; choose your listing period (one-time payment from - **[SaaSworthy](https://www.saasworthy.com/)** – SaaS comparison and reviews.0, no subscription), with automatic SEO, AEO and GEO foundations.
 
 ## 📈 Marketing & Growth Resources
 
